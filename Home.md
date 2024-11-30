@@ -1,4 +1,4 @@
-`**Welcome to Prepmate – Your Meeting Preparation Companion!**`
+**Welcome to Prepmate – Your Meeting Preparation Companion!**`
 
 `With Prepmate, connect your **Omi App**, calendar, and Gmail to make every meeting and conversation more productive. Here's how you can interact with Prepmate to unlock its full potential:`
 
