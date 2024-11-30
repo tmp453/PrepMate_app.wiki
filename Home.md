@@ -1,82 +1,89 @@
-**Welcome to Prepmate – Your Meeting Preparation Companion!**`
+### **Prepmate App – Your Meeting Preparation Companion**
 
-`With Prepmate, connect your **Omi App**, calendar, and Gmail to make every meeting and conversation more productive. Here's how you can interact with Prepmate to unlock its full potential:`
+With Prepmate, you can connect your **Omi App**, calendar, and Gmail to make every meeting and conversation more productive. Follow these steps to get the most out of Prepmate.
 
-`---`
+---
 
-`### **1. Connect Omi App, Calendar, and Gmail**`
-`**How it works:**  `
-`- Prepmate gathers data from your Omi App, emails, and calendar events. The primary source is your **Omi Friend records**, followed by email details and calendar schedules. `
-`- Once connected, Prepmate works automatically in the background—no need for manual prompts!`
+### **Step 1: Connect Omi App, Calendar, and Gmail**
 
-`**What you need to do:**`
-`1. Authorize Prepmate to connect with your Omi App, Gmail, and calendar.`
-`2. Sit back as Prepmate continuously listens, analyzes, and prepares everything for you.`
+**How Prepmate Works:**
+- Prepmate gathers data from your **Omi Friend recordings**, **emails**, and **calendar events**.
+- Once connected, it works automatically in the background—no manual prompts needed!
 
-`---`
+**What to Do:**
+1. Authorize Prepmate to connect with your Omi App, Gmail, and calendar.
+2. Let Prepmate continuously listen, analyze, and prepare everything for you.
 
-`### **2. Key Features**`
+---
 
-`#### **A. Automatic Pre-Meeting Briefs**`
-`Prepmate automatically prepares detailed meeting briefs for every scheduled meeting.`
+### **Step 2: Explore Prepmate’s Key Features**
 
-`**How it works:**`
-`- It pulls data from **Omi Friend recordings**, **emails**, **calendar events**, and **reliable online sources**.`
-`- Information is consolidated, verified, and organized into actionable summaries.`
+#### **A. Automatic Pre-Meeting Briefs**
+Prepmate prepares detailed meeting briefs for every scheduled meeting.
 
-`**What you get:**`
-`- Meeting context, participants, and key stakeholders.`
-`- Suggested questions, documents, and preparation tips.`
-`- Meeting type (online/offline), location (with Google Maps links), and duration recommendations.`
-`- Notifications sent directly to your phone when a pre-meeting brief is ready.`
+**How It Works:**
+- Collects data from **Omi Friend recordings**, **emails**, **calendar events**, and other reliable sources.
+- Consolidates, verifies, and organizes information into actionable summaries.
 
-`**How to use:**`
-`1. Schedule your meetings in your calendar.`
-`2. Prepmate will generate a brief automatically and notify you!`
+**What You Get:**
+- Meeting context, participants, and stakeholders.
+- Suggested questions, preparation tips, and relevant documents.
+- Meeting type (online/offline), location (with Google Maps links), and duration recommendations.
+- Notifications directly to your phone when a pre-meeting brief is ready.
 
-`---`
+**Steps:**
+1. Schedule your meetings in your calendar.
+2. Prepmate will generate a brief automatically and notify you.
 
-`#### **B. Analyze Conversations and Suggest Potential Meetings**`
-`Even if a meeting isn’t scheduled yet, Prepmate helps you identify new opportunities for follow-ups or deeper discussions.`
+---
 
-`**How it works:**`
-`- Prepmate analyzes **Omi Friend recordings** and emails to detect relevant conversation topics or people worth reconnecting with.`
-`- It prioritizes recommendations based on data trends, past conversations, and AI analysis.`
+#### **B. Analyze Conversations and Suggest Potential Meetings**
+Prepmate identifies follow-up opportunities or deeper discussion topics—even if no meeting is scheduled yet.
 
-`**What you get:**`
-`- Suggestions for whom you should meet or follow up with, based on recurring challenges or unexplored opportunities.`
-`- Recommendations for mentors, collaborators, or experts aligned with your needs.`
-`- Analysis of topics or areas that require further attention.`
+**How It Works:**
+- Analyzes **Omi Friend recordings** and emails to detect relevant topics or people.
+- Prioritizes recommendations based on recurring challenges, past conversations, and AI analysis.
 
-`**How to use:**`
-`1. Allow Prepmate to analyze your Omi and email data.`
-`2. Check your dashboard for suggested follow-ups or receive proactive alerts for important connections.`
+**What You Get:**
+- Suggestions for follow-ups, mentors, or collaborators.
+- Topics requiring further exploration.
+- Insights into unexplored opportunities.
 
-`---`
+**Steps:**
+1. Allow Prepmate to analyze your Omi and email data.
+2. Check your dashboard for suggested follow-ups or receive proactive alerts.
 
-`#### **C. Resource Recommendations**`
-`Prepmate suggests books, articles, courses, and other resources tailored to your needs.`
+---
 
-`**How it works:**`
-`- AI matches resources with the challenges and interests extracted from your conversations and emails.`
-`- Sources include trusted leaders like Bill Gates and globally recognized organizations.`
+#### **C. Tailored Resource Recommendations**
+Prepmate suggests books, articles, courses, and other resources tailored to your needs.
 
-`**What you get:**`
-`- Recommended resources to address weaknesses or enhance your professional growth.`
-`- Suggestions for trending topics in your industry.`
+**How It Works:**
+- AI matches recommendations to challenges and interests extracted from conversations and emails.
+- Sources include leaders like Bill Gates and globally recognized organizations.
 
-`**How to use:**`
-`1. Enable Prepmate's recommendation feature.`
-`2. Receive tailored resources every 6 hours or based on real-time analysis of your inputs.`
+**What You Get:**
+- Resources to address weaknesses or enhance professional growth.
+- Suggestions for trending industry topics.
 
-`---`
+**Steps:**
+1. Enable Prepmate's recommendation feature.
+2. Receive tailored resources every 6 hours or in real-time as needed.
 
-`### **3. Real-Time Execution**`
-`**How Prepmate works in real-time:**`
-`- **Every 6 hours:** The app analyzes new data and provides updates across all features.`
-`- **When meetings are scheduled:** Prepmate instantly prioritizes creating pre-meeting briefs.`
+---
 
-`---`
+### **Step 3: Real-Time Updates**
 
-`**Experience smarter meeting preparation and unlock hidden opportunities with Prepmate!**  `
-`Download and start now to maximize your productivity! 🚀`
+**How Prepmate Works in Real-Time:**
+- **Every 6 hours:** Analyzes new data and updates all features.
+- **When meetings are scheduled:** Instantly prioritizes creating pre-meeting briefs.
+
+---
+
+### **Conclusion**
+Experience smarter meeting preparation and unlock hidden opportunities with Prepmate! Start now to maximize your productivity 🚀
+
+--- 
+
+**Pro Tip:**  
+Keep Prepmate connected to your Omi App, Gmail, and calendar for seamless updates and suggestions.
