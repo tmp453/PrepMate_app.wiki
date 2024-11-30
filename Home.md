@@ -78,12 +78,7 @@ Prepmate suggests books, articles, courses, and other resources tailored to your
 - **Every 6 hours:** Analyzes new data and updates all features.
 - **When meetings are scheduled:** Instantly prioritizes creating pre-meeting briefs.
 
----
-
-### **Conclusion**
-Experience smarter meeting preparation and unlock hidden opportunities with Prepmate! Start now to maximize your productivity 🚀
-
 --- 
 
 **Pro Tip:**  
-Keep Prepmate connected to your Omi App, Gmail, and calendar for seamless updates and suggestions.
+Keep Prepmate connected to your Omi App, Gmail, and Calendar for seamless updates and suggestions.
