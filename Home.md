@@ -1,6 +1,6 @@
 ### **Prepmate App – Your Meeting Preparation Companion**
 
-With Prepmate, you can connect your **Omi App**, calendar, and Gmail to make every meeting and conversation more productive. Follow these steps to get the most out of Prepmate.
+With Prepmate, you can connect your **Omi App**, **Calendar**, and **Gmail** to make every meeting and conversation more productive. Follow these steps to get the most out of Prepmate.
 
 ---
 
